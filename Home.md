@@ -16,7 +16,7 @@ plugins {
 }
 ```
 
-or for earlier versions of Gradle:
+### Earlier versions of Gradle (may not work):
 
 ```
 
@@ -35,3 +35,33 @@ buildscript {
     }
 }
 ```
+
+### Snapshot testing 
+
+To run this plugin from Github, for testing before a release:
+```
+git checkout https://github.com/crotwell/gradle-macappbundle.git
+cd gradle-macappbundle
+gradle publishToMavenLocal
+```
+and then in your project's build.gradle, updating the version as needed:
+
+```
+buildscript {
+    repositories {
+        maven {
+            url 'file:<yourHomeDirectory>/.m2/repository'
+        }
+    }
+    dependencies {
+        classpath 'edu.sc.seis:macAppBundle:2.1.7-SNAPSHOT'
+    }
+}
+
+apply plugin: "edu.sc.seis.macAppBundle"
+
+macAppBundle {
+    mainClassName = "com.example.myApp.Start"
+}
+```
+
