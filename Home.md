@@ -1,6 +1,6 @@
 A [Gradle](http://www.gradle.org) Plugin to create a Mac OSX .app application based on the project.
 
-**Version 2.1.6 released 04 April 2016.**
+**Version 2.3.0 released 27 November 2018.**
 
 Now available via the Gradle Plugin Portal. Please see:
 http://plugins.gradle.org/plugin/edu.sc.seis.macAppBundle
@@ -12,7 +12,7 @@ As of version 1.0.9, the macappbundle is available from mavenCentral, which fixe
 For gradle 2.1 or later:
 ```
 plugins {
-  id "edu.sc.seis.macAppBundle" version "2.1.6"
+  id "edu.sc.seis.macAppBundle" version "2.3.0"
 }
 ```
 
@@ -31,7 +31,7 @@ buildscript {
         jcenter()
     }
     dependencies {
-        classpath 'edu.sc.seis.gradle:macappbundle:2.1.6'
+        classpath 'edu.sc.seis.gradle:macappbundle:2.3.0'
     }
 }
 ```
@@ -54,7 +54,7 @@ buildscript {
         }
     }
     dependencies {
-        classpath 'edu.sc.seis:macAppBundle:2.1.7-SNAPSHOT'
+        classpath 'edu.sc.seis:macAppBundle:2.3.0-SNAPSHOT'
     }
 }
 
